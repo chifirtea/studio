@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Color Images Copy & Print · concept preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.55;overflow-x:hidden;padding-bottom:64px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.ribbon{position:relative;z-index:30;background:#000;color:#bbb;font:500 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:9px 12px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex}
+.callbar a{flex:1;text-align:center;padding:17px 8px;font:700 15px/1 var(--body);letter-spacing:.04em}
+.callbar a:first-child{background:var(--acc);color:var(--on-acc)}
+.callbar a:last-child{background:#000;color:#fff}
+@media(min-width:860px){body{padding-bottom:0}.callbar{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+footer{padding:44px 0 36px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+footer p+p{margin-top:8px}
+:root{--bg:#0d0d0f;--panel:#17171a;--acc:#ffe600;--on-acc:#0d0d0f;--ink:#f6f6f2;--soft:#d9d9d2;--mute:#8e8e88;--line:#2a2a2e;--c:#00aeef;--m:#ec008c;--y:#ffe600;--body:'Instrument Sans',sans-serif;--disp:'Familjen Grotesk',sans-serif;--hw:700;--r:999px;--r2:0;--h1a:56px;--h1b:15vw;--h1c:160px;--hl:.9;--hls:-.05em;--h1d:10.5vw}
+
+.hero{position:relative;min-height:94svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero.ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(13,13,15,.76) 0,rgba(13,13,15,.12) 28%,rgba(13,13,15,.84) 62%,var(--bg) 97%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:50px}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:22px;white-space:nowrap}
+.logo{font:var(--lw,700) 19px/1 var(--disp);letter-spacing:var(--lls,0)}.logo b,.logo i{color:var(--acc)}
+nav a.tel{font:600 14px/1 var(--body)}
+.kick{font:600 12px/1.5 var(--body);letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font:var(--hw,700) clamp(var(--h1a,54px),var(--h1b,14vw),var(--h1c,150px))/var(--hl,.94) var(--disp);letter-spacing:var(--hls,-.02em);text-transform:var(--tt,none)}
+h1 em,h2 em{font-style:var(--em,normal);color:var(--acc)}
+.lead{max-width:460px;margin-top:22px;font-size:18px;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:20px 26px;border-radius:var(--r,0);transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}.btn.p{background:var(--acc);color:var(--on-acc)}.btn.s{border:1px solid var(--ink)}
+section{padding:74px 0}
+h2{font:var(--hw,700) clamp(38px,8.6vw,84px)/1 var(--disp);letter-spacing:var(--hls,-.02em);text-transform:var(--tt,none)}
+.cards{display:grid;gap:12px;margin-top:38px}
+.card{padding:26px 22px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r2,0);transition:border-color .25s,transform .25s}
+.card:hover{border-color:var(--acc);transform:translateY(-4px)}
+.card small{font:600 11.5px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.card h3{font:var(--hw,700) 28px/1.05 var(--disp);text-transform:var(--tt,none);margin:10px 0 8px}.card p{color:var(--mute);font-size:15px}
+.rows{margin-top:34px}
+.rows div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.rows div:last-child{border-bottom:1px solid var(--line)}
+.rows h3{font:var(--hw,700) clamp(24px,5.6vw,40px)/1.05 var(--disp);text-transform:var(--tt,none)}.rows p{max-width:46%;text-align:right;font-size:14px;color:var(--mute)}
+.pic{width:100%;margin-top:44px;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r2,0)}
+.band{background:var(--acc);color:var(--on-acc);text-align:center}.band h2 em{color:inherit;opacity:.6}
+.band p{max-width:540px;margin:18px auto 0;font-size:18px;font-weight:500}
+.band .btn{margin-top:26px;background:var(--on-acc);color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.chips span{font:500 14px/1 var(--body);padding:11px 15px;border:1px solid var(--line);border-radius:999px}
+.vgrid{display:grid;gap:28px;margin-top:38px}
+.vgrid h4{font:600 12px/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.vgrid p{font:var(--hw,700) 25px/1.2 var(--disp);text-transform:var(--tt,none)}
+@media(min-width:860px){section{padding:110px 0}h1{font-size:clamp(84px,var(--h1d,9vw),var(--h1c,150px))}.cards{grid-template-columns:repeat(3,1fr)}.cards.two{grid-template-columns:1fr 1fr}.vgrid{grid-template-columns:repeat(3,1fr)}.pic{aspect-ratio:16/8}.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.split .pic{margin-top:0;aspect-ratio:4/5}}
+
+.hero{background:var(--bg)}
+.ink{position:absolute;border-radius:50%;mix-blend-mode:screen;filter:saturate(1.1);animation:fl 14s ease-in-out infinite alternate}
+.ink.c{background:var(--c);width:min(74vw,520px);aspect-ratio:1;right:-8%;top:6%}
+.ink.m{background:var(--m);width:min(66vw,460px);aspect-ratio:1;right:22%;top:24%;animation-delay:-5s}
+.ink.y{background:var(--y);width:min(60vw,420px);aspect-ratio:1;right:2%;top:36%;animation-delay:-9s}
+@keyframes fl{to{transform:translate(-4%,5%) scale(1.06)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,15,.2),rgba(13,13,15,.78) 62%,var(--bg) 96%)}
+.reg{display:flex;gap:6px;margin-bottom:20px}.reg i{width:22px;height:22px;border-radius:50%}
+h1 em{color:var(--y)}
+.prod{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:34px}
+.prod span{font:700 clamp(28px,6.6vw,58px)/1.08 var(--disp);letter-spacing:-.04em;transition:color .2s}
+.prod span:nth-child(3n+1):hover{color:var(--c)}.prod span:nth-child(3n+2):hover{color:var(--m)}.prod span:nth-child(3n):hover{color:var(--y)}
+.prod span::after{content:"/";margin-left:18px;color:var(--line)}
+.card{border-top:6px solid var(--c)}.card:nth-child(2){border-top-color:var(--m)}.card:nth-child(3){border-top-color:var(--y)}
+</style></head><body>
+<div class="ribbon">Concept preview · not the official website</div>
+
+<header class="hero"><div class="ink c"></div><div class="ink m"></div><div class="ink y"></div>
+<nav><div class="logo">Color Images</div><a class="tel" href="tel:+18185672900">(818) 567-2900</a></nav>
+<div class="wrap"><div class="reg"><i style="background:var(--c)"></i><i style="background:var(--m)"></i><i style="background:var(--y)"></i><i style="background:#fff"></i></div>
+<p class="kick">Copy &amp; print · Burbank · since 1989</p><h1>Printed<br>right, <em>ready<br>on time.</em></h1>
+<p class="lead">Business cards, headshots, posters, banners and everything between. Send the file or walk it in on Olive Ave.</p>
+<div class="btns"><a class="btn p" href="tel:+18185672900">Get a quote</a><a class="btn s" href="#how">Send us a file</a></div></div></header>
+<section><div class="wrap"><h2 class="reveal">We <em>print</em></h2>
+<div class="prod reveal"><span>Business cards</span><span>Headshots</span><span>Posters</span><span>Postcards</span><span>Banners</span><span>Brochures</span><span>Booklets</span><span>Flyers</span><span>Invitations</span><span>Menus</span><span>Stickers</span><span>Signs</span></div></div></section>
+<section id="how" style="padding-top:0"><div class="wrap"><h2 class="reveal">Three ways <em>to order</em></h2><div class="cards "><div class="card reveal"><small>Online</small><h3>Upload your file</h3><p>Send artwork from your desk and pick up when it is done.</p></div><div class="card reveal"><small>Phone</small><h3>Call for a quote</h3><p>Tell us the size, the stock and the deadline.</p></div><div class="card reveal"><small>In person</small><h3>Walk in</h3><p>See paper and proofs before you commit.</p></div></div></div></section>
+<section class="band"><div class="wrap"><h2 class="reveal">Deadline <em>tomorrow?</em></h2><p class="reveal">Call before you panic. Rush jobs are a normal day here.</p><a class="btn reveal" href="tel:+18185672900">(818) 567-2900</a></div></section>
+<section id="visit"><div class="wrap"><h2 class="reveal">Find <em>the shop</em></h2>
+<div class="vgrid"><div class="reveal"><h4>Address</h4><p>2320 W Olive Ave<br>Burbank, CA 91506</p></div><div class="reveal"><h4>Hours</h4><p>Call for<br>today's hours</p></div><div class="reveal"><h4>Phone</h4><p><a href="tel:+18185672900">(818) 567-2900</a></p></div></div>
+<div class="btns"><a class="btn s" href="https://www.google.com/maps/search/?api=1&query=Color+Images+Copy+and+Print+2320+W+Olive+Ave+Burbank+CA" target="_blank" rel="noopener">Open in Maps</a></div></div></section><footer><div class="wrap"><p>Color Images Copy & Print · concept preview</p><p>This page is a design concept made to show what a website could look like. Photos are illustrations, not the shop's own. Details come from public listings and should be confirmed by the owner.</p></div></footer>
+<div class="callbar"><a href="tel:+18185672900">Call now</a><a href="https://www.google.com/maps/search/?api=1&query=Color+Images+Copy+and+Print+2320+W+Olive+Ave+Burbank+CA" target="_blank" rel="noopener">Directions</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>

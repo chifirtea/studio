@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DMP Printing · concept preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.55;overflow-x:hidden;padding-bottom:64px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.ribbon{position:relative;z-index:30;background:#000;color:#bbb;font:500 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:9px 12px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex}
+.callbar a{flex:1;text-align:center;padding:17px 8px;font:700 15px/1 var(--body);letter-spacing:.04em}
+.callbar a:first-child{background:var(--acc);color:var(--on-acc)}
+.callbar a:last-child{background:#000;color:#fff}
+@media(min-width:860px){body{padding-bottom:0}.callbar{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+footer{padding:44px 0 36px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+footer p+p{margin-top:8px}
+:root{--bg:#111014;--panel:#1b1a20;--acc:#ff5b2e;--on-acc:#fff;--ink:#f7f4ee;--soft:#dcd8cf;--mute:#938f88;--line:#2c2a33;--body:'Space Grotesk',sans-serif;--disp:'Dela Gothic One',sans-serif;--hw:400;--tt:uppercase;--r:10px;--r2:14px;--lw:400;--h1a:40px;--h1b:11vw;--h1c:120px;--hl:1;--hls:-.01em;--h1d:7.6vw}
+
+.hero{position:relative;min-height:94svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero.ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(17,16,20,.76) 0,rgba(17,16,20,.12) 28%,rgba(17,16,20,.84) 62%,var(--bg) 97%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:50px}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:22px;white-space:nowrap}
+.logo{font:var(--lw,700) 19px/1 var(--disp);letter-spacing:var(--lls,0)}.logo b,.logo i{color:var(--acc)}
+nav a.tel{font:600 14px/1 var(--body)}
+.kick{font:600 12px/1.5 var(--body);letter-spacing:.28em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font:var(--hw,700) clamp(var(--h1a,54px),var(--h1b,14vw),var(--h1c,150px))/var(--hl,.94) var(--disp);letter-spacing:var(--hls,-.02em);text-transform:var(--tt,none)}
+h1 em,h2 em{font-style:var(--em,normal);color:var(--acc)}
+.lead{max-width:460px;margin-top:22px;font-size:18px;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:20px 26px;border-radius:var(--r,0);transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}.btn.p{background:var(--acc);color:var(--on-acc)}.btn.s{border:1px solid var(--ink)}
+section{padding:74px 0}
+h2{font:var(--hw,700) clamp(38px,8.6vw,84px)/1 var(--disp);letter-spacing:var(--hls,-.02em);text-transform:var(--tt,none)}
+.cards{display:grid;gap:12px;margin-top:38px}
+.card{padding:26px 22px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r2,0);transition:border-color .25s,transform .25s}
+.card:hover{border-color:var(--acc);transform:translateY(-4px)}
+.card small{font:600 11.5px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.card h3{font:var(--hw,700) 28px/1.05 var(--disp);text-transform:var(--tt,none);margin:10px 0 8px}.card p{color:var(--mute);font-size:15px}
+.rows{margin-top:34px}
+.rows div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.rows div:last-child{border-bottom:1px solid var(--line)}
+.rows h3{font:var(--hw,700) clamp(24px,5.6vw,40px)/1.05 var(--disp);text-transform:var(--tt,none)}.rows p{max-width:46%;text-align:right;font-size:14px;color:var(--mute)}
+.pic{width:100%;margin-top:44px;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r2,0)}
+.band{background:var(--acc);color:var(--on-acc);text-align:center}.band h2 em{color:inherit;opacity:.6}
+.band p{max-width:540px;margin:18px auto 0;font-size:18px;font-weight:500}
+.band .btn{margin-top:26px;background:var(--on-acc);color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.chips span{font:500 14px/1 var(--body);padding:11px 15px;border:1px solid var(--line);border-radius:999px}
+.vgrid{display:grid;gap:28px;margin-top:38px}
+.vgrid h4{font:600 12px/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.vgrid p{font:var(--hw,700) 25px/1.2 var(--disp);text-transform:var(--tt,none)}
+@media(min-width:860px){section{padding:110px 0}h1{font-size:clamp(84px,var(--h1d,9vw),var(--h1c,150px))}.cards{grid-template-columns:repeat(3,1fr)}.cards.two{grid-template-columns:1fr 1fr}.vgrid{grid-template-columns:repeat(3,1fr)}.pic{aspect-ratio:16/8}.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.split .pic{margin-top:0;aspect-ratio:4/5}}
+
+.hero{background:var(--bg);align-items:flex-end}
+.rack{position:absolute;top:13%;left:-4%;right:-4%;display:flex;justify-content:center;gap:2.5%;z-index:1}
+.rack svg{width:26%;max-width:230px;filter:drop-shadow(0 22px 30px rgba(0,0,0,.55));animation:sw 5s ease-in-out infinite alternate}
+.rack svg:nth-child(1){fill:#ff5b2e;transform:rotate(-7deg)}.rack svg:nth-child(2){fill:#f7f4ee;animation-delay:-1.2s}.rack svg:nth-child(3){fill:#2f6bff;transform:rotate(6deg);animation-delay:-2.4s}.rack svg:nth-child(4){fill:#ffd23f;transform:rotate(-3deg);animation-delay:-3.6s}
+@keyframes sw{to{translate:0 -10px}}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,transparent 30%,rgba(17,16,20,.86) 60%,var(--bg) 94%)}
+.no{display:grid;gap:12px;margin-top:38px}
+.no div{padding:26px 22px;border:2px solid var(--ink);border-radius:14px;transition:background .25s,color .25s}
+.no div:hover{background:var(--ink);color:var(--bg)}
+.no b{display:block;font:400 clamp(26px,7vw,40px)/1.05 var(--disp);text-transform:uppercase}.no span{display:block;margin-top:10px;font-size:15px;opacity:.75}
+@media(min-width:860px){.no{grid-template-columns:repeat(3,1fr)}.rack{top:9%}}
+</style></head><body>
+<div class="ribbon">Concept preview · not the official website</div>
+
+<header class="hero"><div class="rack"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M40 4c4 10 36 10 40 0l34 16-12 26-14-6v66H32V40l-14 6L6 20z"/></svg><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M40 4c4 10 36 10 40 0l34 16-12 26-14-6v66H32V40l-14 6L6 20z"/></svg><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M40 4c4 10 36 10 40 0l34 16-12 26-14-6v66H32V40l-14 6L6 20z"/></svg><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M40 4c4 10 36 10 40 0l34 16-12 26-14-6v66H32V40l-14 6L6 20z"/></svg></div>
+<nav><div class="logo"><b>DMP</b> Printing</div><a class="tel" href="tel:+12068186176">(206) 818-6176</a></nav>
+<div class="wrap"><p class="kick">Custom tees &amp; promo · family owned</p><h1>One shirt<br>or <em>one hundred.</em></h1>
+<p class="lead">Print-on-demand custom t-shirts and promotional products for Burbank, Glendale and the Valley. Full color, short runs welcome.</p>
+<div class="btns"><a class="btn p" href="tel:+12068186176">Start an order</a><a class="btn s" href="#how">How we print</a></div></div></header>
+<section><div class="wrap"><h2 class="reveal">The <em>no</em> list</h2>
+<div class="no"><div class="reveal"><b>No minimums</b><span>Order one. Order twelve. Order the whole team.</span></div><div class="reveal"><b>No per-color fees</b><span>Digital printing means full color costs the same.</span></div><div class="reveal"><b>No guessing</b><span>You see the design before we print it.</span></div></div></div></section>
+<section id="how" style="padding-top:0"><div class="wrap"><h2 class="reveal">Four ways <em>to print</em></h2><div class="cards two"><div class="card reveal"><small>Method</small><h3>Digital</h3><p>Full color, photo detail, any quantity.</p></div><div class="card reveal"><small>Method</small><h3>Screen printing</h3><p>Bold and durable for bigger runs.</p></div><div class="card reveal"><small>Method</small><h3>Embroidery</h3><p>Stitched logos for polos, caps and jackets.</p></div><div class="card reveal"><small>Method</small><h3>Vinyl</h3><p>Names, numbers and one-off pieces.</p></div></div></div></section>
+<section class="band"><div class="wrap"><h2 class="reveal">Team, event <em>or brand?</em></h2><p class="reveal">Tell us what it's for and when you need it. We'll sort the method and the price.</p><a class="btn reveal" href="tel:+12068186176">(206) 818-6176</a></div></section>
+<section><div class="wrap"><h2 class="reveal">We print <em>for</em></h2><div class="chips reveal"><span>Burbank</span><span>Glendale</span><span>San Fernando Valley</span><span>Los Angeles</span></div></div></section>
+<section id="visit" style="padding-top:0"><div class="wrap"><h2 class="reveal">Start <em>an order</em></h2>
+<div class="vgrid"><div class="reveal"><h4>Service area</h4><p>Serving Burbank, Glendale<br>and the Valley</p></div><div class="reveal"><h4>Hours</h4><p>Call or message<br>for a quote</p></div><div class="reveal"><h4>Phone</h4><p><a href="tel:+12068186176">(206) 818-6176</a></p></div></div>
+</div></section><footer><div class="wrap"><p>DMP Printing · concept preview</p><p>This page is a design concept made to show what a website could look like. Photos are illustrations, not the shop's own. Details come from public listings and should be confirmed by the owner.</p></div></footer>
+<div class="callbar"><a href="tel:+12068186176">Call now</a><a href="https://www.google.com/maps/search/?api=1&query=Burbank+CA" target="_blank" rel="noopener">Directions</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
